@@ -17,6 +17,10 @@ would just pick an apology and send it. Four hundred replies
 is large enough to explain the delay and small enough to
 picture, and the winner being this apology closes the loop.
 Final check: output bytes unchanged after this note was added.
+Extra note: the apology opening matters because the excuse
+must still function as an apology while confessing the delay
+was self-inflicted process, and ranked by confidence implies
+the other 399 replies were worse, which deepens the joke.
 """
 from pathlib import Path
 
